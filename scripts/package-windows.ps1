@@ -21,7 +21,7 @@ $archive = Join-Path $stage $name
 
 # Only ship known assets, never a working directory, local settings or custom artwork.
 $files = @(
-    'Start.cmd', 'README.md', 'README.ko.md', 'THIRD_PARTY_NOTICES.md',
+    'Start.cmd', 'LICENSE', 'README.md', 'README.ko.md', 'THIRD_PARTY_NOTICES.md',
     'docs/coloring-wall-demo.gif',
     'public/index.html', 'public/style.css', 'public/app.js', 'public/paint.js',
     'public/artwork.svg', 'public/mark.svg', 'public/rounded.woff2',

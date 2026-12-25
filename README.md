@@ -80,3 +80,7 @@ In the portable folder, use `.\Start.cmd` in place of `npm start`. Reload each s
 | `pwsh -File ./scripts/package-windows.ps1` | Builds a portable Windows x64 ZIP under `dist/`. |
 
 The browser check simulates touch input. Test your own phones, projector and venue Wi-Fi before an event. See [third-party notices](THIRD_PARTY_NOTICES.md) for bundled components.
+
+## License
+
+Coloring Wall is licensed under the [MIT License](LICENSE). Third-party components retain their own licenses. See [third-party notices](THIRD_PARTY_NOTICES.md).

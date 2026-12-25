@@ -71,3 +71,7 @@ npm start
 한 PC에서 [벽면](http://127.0.0.1:3000/?mode=wall)과 [색칠 화면](http://127.0.0.1:3000/)을 나란히 열어 볼 수도 있습니다. 기본 포트는 `PORT`로 바꿀 수 있습니다.
 
 [영문 개발 안내](README.md#development) · [외부 구성요소와 라이선스](THIRD_PARTY_NOTICES.md)
+
+## 라이선스
+
+Coloring Wall의 자체 코드에는 [MIT 라이선스](LICENSE)가 적용됩니다. 외부 구성요소에는 각각의 라이선스가 적용됩니다. [외부 구성요소와 라이선스](THIRD_PARTY_NOTICES.md)를 참고하세요.

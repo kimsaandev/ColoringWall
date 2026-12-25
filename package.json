@@ -1,6 +1,7 @@
 {
   "name": "coloring-wall",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "A shared coloring page for phones and a projector, synchronized over a local network.",
   "main": "server.js",
