@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <title>Whale Bay</title>
+  <defs>
+    <path id="cloud" d="M-90 26C-136 26-135-43-80-40C-63-117 50-117 60-42C129-55 136 26 87 26Z"/>
+    <path id="glint" d="M0-28Q5-5 24 0Q5 5 0 28Q-5 5-24 0Q-5-5 0-28Z"/>
+    <g id="fish">
+      <path d="M-42 0Q-111-65-90 0Q-111 65-42 0Z"/>
+      <path d="M-48 0Q5-83 78 0Q8 84-48 0Z"/>
+      <path d="M-16-32Q-35 0-16 32M16-41Q-9 0 16 40"/>
+      <circle cx="40" cy="-6" r="6" fill="#182b47" stroke="none"/>
+    </g>
+    <path id="ripple" d="M-39 0Q-20 18 0 0Q20 18 39 0" fill="none"/>
+  </defs>
+  <g fill="white" stroke="#182b47" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-8-8H1448V908H-8Z"/>
+    <!-- Sky -->
+    <g transform="translate(310 146)">
+      <path d="M0-111V-129M56-96L68-117M96-56L115-67M110 0H135M95 55L115 66M56 96L68 116M0 110V134M-56 96L-67 115M-110 0H-134M-95-55L-116-67M-56-96L-68-117"/>
+      <circle r="84"/>
+      <path d="M-46 0Q-34-24-22 0M22 0Q34-24 46 0M-12 18Q0 33 12 18" fill="none"/>
+    </g>
+    <use href="#cloud" transform="translate(48 124) scale(.88)"/>
+    <path d="M897 245A205 205 0 0 1 1307 245Z"/>
+    <path d="M936 245A166 166 0 0 1 1268 245Z"/>
+    <path d="M975 245A127 127 0 0 1 1229 245Z"/>
+    <path d="M1014 245A88 88 0 0 1 1190 245Z"/>
+    <path d="M897 245H1307" stroke="white" stroke-width="13"/>
+    <use href="#cloud" transform="translate(942 236) scale(.93)"/>
+    <use href="#cloud" transform="translate(1281 228) scale(1.07)"/>
+    <g fill="none">
+      <path d="M429 286Q461 279 474 308Q483 278 516 273M1380 93Q1404 93 1411 118Q1420 98 1440 98"/>
+      <path d="M721 75Q743 67 761 94Q768 66 795 62"/>
+    </g>
+    <use href="#glint" x="510" y="95"/>
+    <use href="#glint" x="854" y="131"/>
+    <use href="#glint" x="68" y="253"/>
+    <!-- Horizon and island -->
+    <path d="M-7 493Q195 456 393 490T777 491T1175 485T1450 479V920H-7Z"/>
+    <path d="M-8 406Q18 346 60 395Q94 362 135 413Q170 399 198 446Q217 427 248 442Q301 373 337 420Q383 409 400 462L349 492H-8Z"/>
+    <path d="M-10 451Q112 419 218 445Q360 426 426 502Q340 542 187 516Q62 541-10 522Z"/>
+    <g transform="translate(160 310)">
+      <path d="M-40-15H40L68 148Q0 164-68 148Z"/>
+      <path d="M-46 23Q0 34 46 23L55 72Q0 85-55 72Z"/>
+      <path d="M-20 154V120A20 20 0 0 1 20 120V154Q0 157-20 154Z"/>
+      <path d="M-40-16V-81H40V-16Z"/>
+      <path d="M0-81V-16"/>
+      <rect x="-60" y="-26" width="120" height="23" rx="8"/>
+      <path d="M-56-78Q-41-121 0-122Q44-120 56-78Z"/>
+      <path d="M0-122V-140"/>
+    </g>
+    <path d="M10 466Q35 451 60 468M102 497Q128 478 162 495M248 484Q269 462 293 482" fill="none"/>
+    <!-- Sailing dinghy -->
+    <g transform="translate(1293 498)">
+      <path d="M-1 12V-217M0-216L70-197L0-179Z"/>
+      <path d="M-16-172Q-57-88-120-23H-16Z"/>
+      <path d="M17-152Q103-106 111-24H17Z"/>
+      <path d="M17-104Q75-79 78-24H17Z"/>
+      <path d="M-138 6H138Q115 86 7 92Q-88 94-138 6Z"/>
+      <path d="M-114 39H121" fill="none"/>
+      <circle cx="-49" cy="23" r="7" fill="#182b47"/>
+      <circle cx="0" cy="23" r="7" fill="#182b47"/>
+      <circle cx="49" cy="23" r="7" fill="#182b47"/>
+    </g>
+    <!-- Spout -->
+    <path d="M599 371Q595 217 515 215C453 214 456 130 521 140Q606 147 632 293Q654 169 735 164C806 154 818 246 746 241Q670 237 661 371Z"/>
+    <path d="M612 151C554 151 589 80 612 51C634 82 674 151 612 151Z"/>
+    <path d="M803 324C753 324 783 273 805 249C814 275 849 324 803 324Z"/>
+    <!-- Whale -->
+    <path d="M315 575C293 323 575 285 759 367C865 414 886 506 996 490C1036 483 1054 458 1055 424C972 417 930 373 921 313Q914 286 942 291C1001 299 1056 318 1083 374Q1110 302 1188 291Q1215 284 1210 312C1202 383 1169 422 1104 435C1102 493 1084 553 1049 589C1014 651 929 702 845 722C613 781 328 744 315 575Z"/>
+    <path d="M315 575Q376 644 475 610C579 691 868 709 1049 589C1014 651 929 702 845 722C613 781 328 744 315 575Z"/>
+    <path d="M470 597Q466 613 485 622M473 617Q480 654 503 677M542 651Q551 678 567 696M621 675Q627 693 641 707" fill="none"/>
+    <path d="M716 544Q764 525 815 560Q816 598 837 637Q867 679 824 674Q715 652 716 544Z"/>
+    <ellipse cx="512" cy="514" rx="24" ry="30" fill="#182b47"/>
+    <circle cx="505" cy="505" r="8" stroke="none"/>
+    <path d="M481 459Q505 442 529 455" fill="none"/>
+    <ellipse cx="541" cy="572" rx="44" ry="23"/>
+    <ellipse cx="679" cy="421" rx="33" ry="22" transform="rotate(12 679 421)"/>
+    <ellipse cx="746" cy="461" rx="23" ry="17" transform="rotate(22 746 461)"/>
+    <ellipse cx="610" cy="400" rx="18" ry="13"/>
+    <!-- Foreground breakers -->
+    <path d="M-8 627Q67 694 164 627Q249 702 341 643Q408 741 518 698Q598 786 693 721Q814 730 920 687Q1031 743 1109 644Q1215 685 1290 611Q1371 667 1447 608V920H-8Z"/>
+    <path d="M-12 785Q56 744 136 788T339 813T532 828T758 844T993 815T1230 790T1448 786V909H-12Z"/>
+    <use href="#ripple" x="106" y="577"/>
+    <use href="#ripple" x="1164" y="603"/>
+    <use href="#ripple" x="453" y="778"/>
+    <use href="#ripple" x="1303" y="718"/>
+    <use href="#ripple" x="122" y="849"/>
+    <use href="#ripple" x="926" y="861"/>
+    <use href="#fish" transform="translate(246 737) rotate(-6) scale(1.09)"/>
+    <use href="#fish" transform="translate(1124 728) rotate(7) scale(-1.12 1.12)"/>
+    <circle cx="326" cy="680" r="12"/>
+    <circle cx="359" cy="714" r="9"/>
+    <circle cx="998" cy="760" r="13"/>
+    <circle cx="1213" cy="850" r="17"/>
+    <circle cx="1266" cy="872" r="10"/>
+    <use href="#glint" x="539" y="858"/>
+  </g>
+</svg>

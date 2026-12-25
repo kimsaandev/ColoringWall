@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.pfx
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local event artwork can use a private- prefix to stay out of Git.
+public/private-*

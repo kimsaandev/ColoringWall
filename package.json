@@ -1,0 +1,24 @@
+{
+  "name": "coloring-wall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A shared coloring page for phones and a projector, synchronized over a local network.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "test:browser": "node scripts/browser-check.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "qrcode": "1.5.4",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "jsqr": "1.4.0",
+    "playwright-core": "1.66.1"
+  }
+}
